@@ -1,0 +1,17 @@
+### JavaScript Timers
+
+#### setInterval
+The `setInterval` method repeatedly calls a function or executes a code snippet, with a fixed time delay between each call.
+**Syntax:** `const intervalId = setInterval(function, delayInMilliseconds);`
+
+* **Function:** The callback function to execute repeatedly.
+* **Delay:** The time interval to wait between executions in milliseconds (e.g., 1000ms = 1 second).
+* **Behavior:** It loops indefinitely until it is explicitly stopped or the window is closed.
+
+#### clearInterval
+The `clearInterval` method cancels a repeated action previously established by a call to `setInterval`.
+**Syntax:** `clearInterval(intervalId);`
+
+* Pass the unique `intervalId` returned by `setInterval` to stop the loop.
+
+---

@@ -1,0 +1,15 @@
+setTimeout
+
+The `setTimeout` method executes a function once after a specified delay. Syntax: `const timerId = setTimeout(function, delayInMilliseconds);`
+
+• Function: The callback function to execute.
+
+• Delay: The time to wait in milliseconds.
+
+• Note: You can pass additional arguments after the delay to be passed directly into the handler function.
+
+clearTimeout
+
+The `clearTimeout` method cancels a timer previously established with `setTimeout`. Syntax: `clearTimeout(timerId);`
+
+• Pass the unique `timerId` returned by `setTimeout` to stop the execution if it hasn't run yet.

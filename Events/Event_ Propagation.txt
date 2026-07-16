@@ -1,0 +1,17 @@
+
+element.addEventListener('click', function, true/false);
+
+Event propagation is the mechanism that determines how an event travels through the DOM tree and which elements receive the event notification when an interaction occurs.
+------------------------------------------------
+It consists of three distinct phases:
+
+1. The Three Phases
+Capturing Phase: The event starts at the very top of the DOM (the window object) and travels down through the parent elements toward the specific target element.
+
+Target Phase: The event reaches the actual element that was triggered (e.g., the specific button you clicked).
+
+Bubbling Phase: After reaching the target, the event travels back up the DOM tree, triggering listeners on the parent elements one by one.
+-------------------------------------------------------------------
+Use false (Default): If you want Bubbling. This is the standard behavior where the event triggers on the target element first, then moves up to the parents. This is what you should use 99% of the time.
+
+Use true: If you want Capturing. This forces the event to trigger on the parent elements first as it "captures" its way down to the target. This is rarely used unless you have a very specific need to intercept an event before it reaches its target.

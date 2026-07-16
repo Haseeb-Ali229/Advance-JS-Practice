@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set and Clear Timeout</title>
+</head>
+
+<body>
+    <h1>Set and Clear Timeout</h1>
+    <button id="stop">stop</button>
+</body>
+<script>
+    const change_color = function () {
+        document.body.style.backgroundColor = "green";
+    }
+    const change = setTimeout(change_color, 3000);
+    document.getElementById('stop').addEventListener('click', function () {
+        clearTimeout(change);
+    })
+</script>
+
+</html>

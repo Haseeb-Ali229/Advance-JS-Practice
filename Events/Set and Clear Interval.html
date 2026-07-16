@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set and clear Interval</title>
+</head>
+<body>
+    <h1>Set and clear Interval</h1>
+    <button id="stop">stop</button>
+    <button id="start">start</button>
+</body>
+<script>
+    let stat;
+    document.getElementById('start').addEventListener('click',function(){
+        stat=setInterval(function(){
+            console.log("Today's date is: ",Date.now());
+        },3000)
+    })
+    document.getElementById('stop').addEventListener('click',function(){
+        clearInterval(stat)
+    })
+</script>
+</html>
